@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Shorts Blocker</string>
+    <string name="service_description">YouTube Shorts খুললে স্বয়ংক্রিয়ভাবে পিছনে ফিরিয়ে দেয়।</string>
+    <string name="title">YouTube Shorts ব্লকার</string>
+    <string name="enable_block">Shorts ব্লক চালু</string>
+    <string name="open_settings">অ্যাক্সেসিবিলিটি সেটিংস খুলুন</string>
+    <string name="status_on">সার্ভিস চালু আছে ✅</string>
+    <string name="status_off">সার্ভিস বন্ধ ❌ — নিচের বাটনে চেপে "Shorts Blocker" চালু করুন</string>
+    <string name="blocked_count">এ পর্যন্ত ব্লক করা হয়েছে: %1$d বার</string>
+</resources>
